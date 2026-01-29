@@ -1,0 +1,17 @@
+{
+		"version": "1.0.0.0",
+		"author": {"name":"","email":""},
+		"resources": [
+			{
+				"resourceId": "rId0",
+				"sourceType": 5,
+				"file": "resources/waterfallvisual12345.pbiviz.json"
+			}
+		],
+		"visual": {"name":"waterfallvisual","displayName":"Waterfall Interactive","guid":"waterfallvisual12345","visualClassName":"Visual","version":"1.0.0.0","description":"Custom stacked waterfall visual with total column","supportUrl":"https://github.com/emiliabyk/powerbi-waterfall-interactive","gitHubUrl":""},
+		"metadata": {
+			"pbivizjson": {
+				"resourceId": "rId0"
+			}
+		}
+	}
